@@ -1,0 +1,7 @@
+series,provider,url,first_date,last_date,rows
+"Brent crude spot, USD/bbl",US EIA,https://github.com/datasets/oil-prices,1987-05-20,2026-10-20,9112
+"WTI crude spot, USD/bbl",US EIA,https://github.com/datasets/oil-prices,1986-01-02,2026-10-20,9527
+USD/INR (INR per USD),Federal Reserve H.10 via FRED,https://github.com/datasets/exchange-rates,1973-01-02,2026-10-16,13482
+CBOE VIX close,CBOE,https://github.com/datasets/finance-vix,1990-01-02,2026-09-22,9278
+NIFTY 50 index close (price index),NSE via GitHub repo,https://github.com/kalilurrahman/NIFTY_50_STOCK_DATA,2007-09-17,2026-04-13,4554
+NIFTY 50 extension + sector proxies (NAV),AMFI via historical-mf-data,https://github.com/captn3m0/historical-mf-data,see proxies table,2026-10-21,4464

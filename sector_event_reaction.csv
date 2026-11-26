@@ -1,0 +1,41 @@
+direction,sector,window,n_events,mean_rel_ret,share_positive
+Oil UP,PSU Banks,"during shock [-20,0]",11,-0.968,0.545
+Oil UP,PSU Banks,"after detection [0,+20]",11,0.122,0.545
+Oil UP,Banks,"during shock [-20,0]",9,0.415,0.556
+Oil UP,Banks,"after detection [0,+20]",9,-0.305,0.444
+Oil UP,Midcap,"during shock [-20,0]",10,0.211,0.5
+Oil UP,Midcap,"after detection [0,+20]",10,0.256,0.6
+Oil UP,Energy & PSU (CPSE),"during shock [-20,0]",6,2.007,0.667
+Oil UP,Energy & PSU (CPSE),"after detection [0,+20]",7,-1.191,0.429
+Oil UP,IT,"during shock [-20,0]",5,-5.982,0.4
+Oil UP,IT,"after detection [0,+20]",5,1.614,0.6
+Oil UP,Auto & Transport,"during shock [-20,0]",11,0.868,0.636
+Oil UP,Auto & Transport,"after detection [0,+20]",11,1.998,0.727
+Oil UP,FMCG,"during shock [-20,0]",11,-1.168,0.273
+Oil UP,FMCG,"after detection [0,+20]",11,0.699,0.545
+Oil UP,Pharma,"during shock [-20,0]",11,1.894,0.636
+Oil UP,Pharma,"after detection [0,+20]",11,-1.414,0.364
+Oil UP,Infrastructure,"during shock [-20,0]",11,0.856,0.727
+Oil UP,Infrastructure,"after detection [0,+20]",11,0.474,0.455
+Oil UP,Resources & Energy,"during shock [-20,0]",9,2.639,0.778
+Oil UP,Resources & Energy,"after detection [0,+20]",10,-0.03,0.8
+Oil DOWN,PSU Banks,"during shock [-20,0]",12,3.928,0.75
+Oil DOWN,PSU Banks,"after detection [0,+20]",12,-2.62,0.333
+Oil DOWN,Banks,"during shock [-20,0]",8,0.794,0.75
+Oil DOWN,Banks,"after detection [0,+20]",8,-0.064,0.625
+Oil DOWN,Midcap,"during shock [-20,0]",9,3.164,0.889
+Oil DOWN,Midcap,"after detection [0,+20]",9,0.258,0.444
+Oil DOWN,Energy & PSU (CPSE),"during shock [-20,0]",6,-4.557,0.167
+Oil DOWN,Energy & PSU (CPSE),"after detection [0,+20]",6,0.143,0.667
+Oil DOWN,IT,"during shock [-20,0]",4,-4.729,0.25
+Oil DOWN,IT,"after detection [0,+20]",4,-1.046,0.5
+Oil DOWN,Auto & Transport,"during shock [-20,0]",12,1.775,0.75
+Oil DOWN,Auto & Transport,"after detection [0,+20]",12,0.923,0.583
+Oil DOWN,FMCG,"during shock [-20,0]",12,2.967,0.667
+Oil DOWN,FMCG,"after detection [0,+20]",12,1.353,0.75
+Oil DOWN,Pharma,"during shock [-20,0]",12,1.762,0.5
+Oil DOWN,Pharma,"after detection [0,+20]",12,1.947,0.75
+Oil DOWN,Infrastructure,"during shock [-20,0]",12,1.095,0.75
+Oil DOWN,Infrastructure,"after detection [0,+20]",12,-0.237,0.417
+Oil DOWN,Resources & Energy,"during shock [-20,0]",9,-1.873,0.333
+Oil DOWN,Resources & Energy,"after detection [0,+20]",9,0.276,0.556

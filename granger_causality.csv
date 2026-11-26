@@ -1,0 +1,17 @@
+sample,direction,lag,F,p
+Full,Brent -> NIFTY,1,1.4445,0.2297
+Full,Brent -> NIFTY,2,1.2216,0.2952
+Full,Brent -> NIFTY,3,0.8702,0.456
+Full,Brent -> NIFTY,4,0.5985,0.6638
+Full,NIFTY -> Brent,1,0.7981,0.3719
+Full,NIFTY -> Brent,2,0.5085,0.6015
+Full,NIFTY -> Brent,3,2.5908,0.0516
+Full,NIFTY -> Brent,4,2.9426,0.0196
+Ex-COVID,Brent -> NIFTY,1,0.0242,0.8764
+Ex-COVID,Brent -> NIFTY,2,0.0292,0.9712
+Ex-COVID,Brent -> NIFTY,3,0.0494,0.9855
+Ex-COVID,Brent -> NIFTY,4,0.0343,0.9978
+Ex-COVID,NIFTY -> Brent,1,0.0688,0.7931
+Ex-COVID,NIFTY -> Brent,2,0.1521,0.8589
+Ex-COVID,NIFTY -> Brent,3,0.5726,0.6331
+Ex-COVID,NIFTY -> Brent,4,1.0883,0.361

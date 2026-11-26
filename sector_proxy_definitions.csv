@@ -1,0 +1,11 @@
+column,label,instrument
+psu_banks,PSU Banks,ETF: Kotak Nifty PSU Bank ETF
+banks,Banks,ETF: SBI Nifty Bank ETF
+midcap,Midcap,ETF: Motilal Oswal Nifty Midcap 100 ETF
+cpse,Energy & PSU (CPSE),"ETF: CPSE ETF (ONGC, Coal India, NTPC, Power Grid, Oil India...)"
+it,IT,ETF: Nippon India ETF Nifty IT (from mid-2020)
+auto_transport,Auto & Transport,Active fund: UTI Transportation & Logistics (Regular)
+fmcg,FMCG,Active fund: ICICI Prudential FMCG (Regular)
+pharma,Pharma,Active fund: Nippon India Pharma (Regular)
+infra,Infrastructure,Active fund: ICICI Prudential Infrastructure (Regular)
+resources_energy,Resources & Energy,"Active fund: DSP Natural Resources & New Energy (Direct), part overseas"

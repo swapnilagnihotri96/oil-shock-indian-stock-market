@@ -1,0 +1,7 @@
+driver,direction,n,during_shock_pre20,after_post20,after_post60,usdinr_post20
+Demand / macro,Oil DOWN,5,0.04,-1.75,-15.67,1.45
+Demand / macro,Oil UP,3,8.98,2.42,15.36,-0.35
+Mixed,Oil DOWN,3,0.28,0.67,4.59,0.58
+Mixed,Oil UP,2,0.76,2.86,1.71,-1.36
+Supply / geopolitical,Oil DOWN,4,2.87,-2.9,1.56,0.83
+Supply / geopolitical,Oil UP,6,-0.72,-0.7,0.23,0.26
